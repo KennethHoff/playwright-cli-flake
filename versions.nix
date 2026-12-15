@@ -1,28 +1,28 @@
 {
-  version = "0.1.25";
-  srcHash = "sha256-WCtATa/1WKl7XJxvgrbgslKdH0vh4Bf/p6VX3nGC9rQ=";
-  npmDepsHash = "sha256-sewzAMYMgoJTIwK/Jlejhlxh3dyozlAzfD2czioCWAo=";
+  version = "0.1.26";
+  srcHash = "sha256-QU3fsjBJeyiLiOxK/AukHuSJ+rc6Bd8ww7T2bN+8rLc=";
+  npmDepsHash = "sha256-w8pdZyJ3LOghb/ddl1vQs1T3UwaOi4qXKCROsRON2sY=";
 
   # Chromium revision + Chrome for Testing browserVersion shipped with this
   # playwright-cli release (read from playwright-core/browsers.json).
-  chromiumRevision = "1255";
-  chromiumBrowserVersion = "159.0.8154.6";
+  chromiumRevision = "1259";
+  chromiumBrowserVersion = "160.0.8195.19";
 
   # Per-platform sha256 of the chrome + chrome-headless-shell zips from
   # https://cdn.playwright.dev/builds/cft/<chromiumBrowserVersion>/<platform>/
   # linux-arm64 is not published by Chrome for Testing upstream.
   chromiumHashes = {
     x86_64-linux = {
-      chromium = "sha256-NwYBEGwbVhmq5fBvej/cYINkhhNZNHeUYeKiCNd39ZY=";
-      headless = "sha256-d6ZEL9PIrNO++eEGf8JvXvRkJ30i8OjLWNw+QHej5Fg=";
+      chromium = "sha256-uilZGTgv+WlZYHVO8DNAXxFDGDt+KAGur6czcYUOfog=";
+      headless = "sha256-CAmSi32J//X7sPE1r9k7lQvo1CYGMe2oP5q3vaI+Xis=";
     };
     x86_64-darwin = {
-      chromium = "sha256-aGQQmqQjeF1dXVL9BrwROOArAC/NQAlVogETWMWoMh8=";
-      headless = "sha256-icVvsICrTpunZlbVZpryst/DE8EUNIcej041HAil/8o=";
+      chromium = "sha256-/jSShcEmSAGcaYtO+yJByu4c8tSZdwTrFLvLa1aDYxA=";
+      headless = "sha256-Yp8qYVEhi0CCYTSPGVwRPWBO9kg7jw1oe3Jcj5mLFPs=";
     };
     aarch64-darwin = {
-      chromium = "sha256-Q2CWdqQeKdHHZnk165FKQi7KmLLkncv9bz6XlCAt4So=";
-      headless = "sha256-sI576vAqGeLuXtaVX5w4U6uRds1btXuoevu4Lp+BzCk=";
+      chromium = "sha256-N2kccR4O1FZWMAPAywc1CK2XhbX3mySFwKg8DfmOCgs=";
+      headless = "sha256-s9P2eTBRZN4VFBrm1H7ndoSuryffGDheDlEWAeOMo9o=";
     };
   };
 
